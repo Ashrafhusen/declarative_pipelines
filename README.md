@@ -7,5 +7,5 @@ This folder defines all source code for the 'New Pipeline 2025-08-04 21:23' pipe
 - `utilities`: Utility functions and Python modules used in this pipeline.
 
 
-
+![Pipeline Architecture](./pipeline.png)
 
